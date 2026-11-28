@@ -14,3 +14,10 @@ services:
     restart: always
     volumes:
       - ./backend/data:/app/data
+
+  frontend:
+    build: ./frontend
+    image: bookmarks-frontend
+    ports:
+      - "${PORT:-8080}:80"
+    restart: always
