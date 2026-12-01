@@ -8,6 +8,8 @@
 [![Fastify](https://img.shields.io/badge/fastify-backend-black.svg?logo=fastify)](https://fastify.dev/)
 [![SQLite](https://img.shields.io/badge/sqlite-database-003b57.svg?logo=sqlite)](https://www.sqlite.org/)
 [![Docker](https://img.shields.io/badge/docker-compose-2496ED.svg?logo=docker)](https://docs.docker.com/compose/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Status](https://img.shields.io/badge/status-early%20development-yellow.svg)]()
 
 [Tech Stack](#tech-stack) · [Prerequisites](#prerequisites) · [Setup](#setup)
 
